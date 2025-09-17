@@ -1,0 +1,1 @@
+컴퓨터\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\DISPLAY
